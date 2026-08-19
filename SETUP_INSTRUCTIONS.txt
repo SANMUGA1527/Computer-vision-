@@ -1,0 +1,92 @@
+================================================================================
+          COMPUTER VISION LAB EXPERIMENTS - TERMINAL COMMANDS & PATHS GUIDE
+================================================================================
+
+PREREQUISITES:
+--------------
+- Python 3.8+ installed on Windows / Linux / macOS.
+
+--------------------------------------------------------------------------------
+1. HOW TO CHANGE IMAGE / VIDEO FILE PATHS IN EACH EXPERIMENT:
+--------------------------------------------------------------------------------
+When running these scripts on another device, open the script file in a text editor
+and locate the `if __name__ == "__main__":` section at the bottom.
+
+For Image Experiments:
+    image_path = r"C:\Users\YourUsername\Pictures\your_image.jpg"
+
+For Video Experiments:
+    video_path = r"C:\Users\YourUsername\Videos\your_video.mp4"
+
+* Note: Always use raw string format r"..." for Windows file paths.
+
+--------------------------------------------------------------------------------
+2. TERMINAL COMMAND TO INSTALL DEPENDENCIES ON ANOTHER DEVICE:
+--------------------------------------------------------------------------------
+
+    pip install -r requirements.txt
+
+(Alternative if using specific Python installation):
+    python -m pip install -r requirements.txt
+
+--------------------------------------------------------------------------------
+3. TERMINAL COMMAND TO RUN A SPECIFIC EXPERIMENT PROGRAM:
+--------------------------------------------------------------------------------
+
+    python exp1.py
+    python exp2.py
+    python exp15.py
+    python exp27.py
+    python exp38.py
+    python exp40.py
+
+--------------------------------------------------------------------------------
+4. TERMINAL COMMAND TO RUN ALL 40 EXPERIMENTS AUTOMATICALLY:
+--------------------------------------------------------------------------------
+
+    python -c "import os; [os.system(f'python exp{i}.py') for i in range(1, 41) if os.path.exists(f'exp{i}.py')]"
+
+--------------------------------------------------------------------------------
+EXPERIMENT CATALOG:
+--------------------------------------------------------------------------------
+Exp 1  : Image Loading & Grayscale Conversion
+Exp 2  : Image Smoothing (Gaussian Blur)
+Exp 3  : Canny Edge Detection
+Exp 4  : Histogram Equalization
+Exp 5  : Color Histogram Plotting (Matplotlib)
+Exp 6  : Morphological Erosion
+Exp 7  : Video Playback & Frame Extraction
+Exp 8  : Morphological Dilation
+Exp 9  : Image Scaling (2x & 0.5x)
+Exp 10 : 90° Clockwise Rotation
+Exp 11 : 180° Image Rotation
+Exp 12 : 270° Counter-Clockwise Rotation
+Exp 13 : Affine Transformation
+Exp 14 : Perspective Transformation
+Exp 15 : Harris Corner Detection
+Exp 16 : Sobel Edge Filtering (X, Y & Combined)
+Exp 17 : Text Watermarking Technique
+Exp 18 : ROI Cropping, Copying & Pasting
+Exp 19 : 8-Step Morphological Erosion
+Exp 20 : 8-Step Morphological Dilation
+Exp 21 : Morphological Opening
+Exp 22 : Morphological Closing
+Exp 23 : Top Hat Morphological Operation
+Exp 24 : Black Hat Morphological Operation
+Exp 25 : Watch & General Object Recognition
+Exp 26 : Video Frame Reversal
+Exp 27 : Human Face Detection
+Exp 28 : Vehicle Detection in Video
+Exp 29 : Human Eye Detection
+Exp 30 : Human Smile Detection
+Exp 31 : Threshold-based Image Segmentation
+Exp 32 : White Canvas with Corner Color Boxes
+Exp 33 : Rectangle Shape Drawing
+Exp 34 : Circle Shape Drawing
+Exp 35 : Text String Overlay
+Exp 36 : Color-based Background Subtraction
+Exp 37 : Color-based Foreground Subtraction
+Exp 38 : Human Face Counting
+Exp 39 : Reverse Video Playback in Slow Motion
+Exp 40 : Video Text Extraction & Localization
+================================================================================

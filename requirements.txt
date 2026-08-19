@@ -1,0 +1,19 @@
+# ==============================================================================
+# TERMINAL COMMANDS TO RUN ON ANOTHER DEVICE:
+# ==============================================================================
+# 1. Install dependencies:
+#      pip install -r requirements.txt
+#
+# 2. Run any experiment (e.g. exp1.py to exp40.py):
+#      python exp1.py
+#      python exp27.py
+#      python exp40.py
+#
+# 3. Run all 40 experiments automatically:
+#      python -c "import os; [os.system(f'python exp{i}.py') for i in range(1, 41) if os.path.exists(f'exp{i}.py')]"
+# ==============================================================================
+
+opencv-python>=4.10.0
+numpy>=1.21.0
+matplotlib>=3.5.0
+pillow>=9.0.0
